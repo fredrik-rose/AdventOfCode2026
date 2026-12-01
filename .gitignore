@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# IDEs
+.vscode/
+.idea/
+
+# Advent of Code input files
+input.txt
+*/input.txt
+
+# Problem description
+*.pdf
