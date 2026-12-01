@@ -9,3 +9,9 @@ puzzles can be found here: https://adventofcode.com/2026
 python -m black --line-length 120 --diff adventofcode/ && \
 python -m ruff check adventofcode/
 ```
+
+## Python
+
+### Collections
+
+Collection classes could have useful functions, like `Counter's` `most_common()`.
