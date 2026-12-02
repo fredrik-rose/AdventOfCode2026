@@ -15,3 +15,13 @@ python -m ruff check adventofcode/
 ### Collections
 
 Collection classes could have useful functions, like `Counter's` `most_common()`.
+
+
+### Do-while Loop
+
+```
+while True:
+    stuff()
+    if fail_condition:
+        break
+```
